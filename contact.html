@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Ask Tony | Tony’s Vintage Parts</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Source+Serif+4:wght@400;600&display=swap">
+        <link rel="stylesheet" href="styles.css"><script src="script.js" defer>
+        </script>
+        </head>
+        <body>
+<header class="site-header">
+    <a class="brand" href="index.html">Tony’s Vintage Parts</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="catalog.html">Parts in stock</a>
+        <a href="contact.html" aria-current="page">Ask Tony</a>
+    </nav>
+</header>
+<main>
+    <h1>Ask Tony</h1>
+    <p>Describe the part and what it needs to fit. Tony replies within two working days.</p>
+<form id="ask" novalidate>
+    <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <span class="err" id="name-err"></span>
+    </div>
+<div class="field">
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <span class="err" id="email-err"> </span>
+</div>
+<div class="field">
+    <label for="topic">What are you after?</label>
+    <select id="topic" name="topic" required>
+        <option value="">Choose one</option>
+        <option>A part that isn’t listed</option>
+        <option>A question about a listed part</option>
+        <option>Selling my old hardware</option>
+    </select>
+    <span class="err" id="topic-err"></span>
+</div>
+<div class="field">
+    <label for="msg">Details</label>
+    <textarea id="msg" name="msg" rows="5" required> </textarea>
+    <span class="err" id="msg-err"></span></div>
+<button class="btn" type="submit">Send message</button>
+<p id="status" role="status"></p>
+</form>
+</main>
+<footer>
+    <p>Tony’s Vintage Parts. Every part is tested before it ships and comes with a 30-day swap.</p>
+</footer>
+</body>
+</html>

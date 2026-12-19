@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Parts in stock | Tony’s Vintage Parts</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Source+Serif+4:wght@400;600&display=swap">
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+<header class="site-header">
+    <a class="brand" href="index.html">Tony’s Vintage Parts</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="catalog.html" aria-current="page">Parts in stock</a>
+        <a href="contact.html">Ask Tony</a></nav></header>
+<main>
+    <h1>Parts in stock</h1>
+    <p>Prices are in US dollars. Condition shows how the part was tested.</p>
+<div class="filters">
+    <div>
+        <label for="search">Search parts</label>
+        <input id="search" type="search" placeholder="e.g. Voodoo">
+    </div>
+    <div>
+        <label for="category">Category</label>
+        <select id="category">
+            <option value="all">All categories</option>
+            <option>Processors</option>
+            <option>Memory</option>
+            <option>Graphics and sound</option>
+            <option>Storage</option>
+            <option>Boards</option>
+        </select>
+    </div>
+</div>
+<p id="count" aria-live="polite"></p>
+<div class="table-wrap">
+    <table>
+        <caption class="sr">Parts currently in stock</caption>
+        <thead>
+            <tr>
+                <th scope="col">Part</th>
+                <th scope="col">Category</th>
+                <th scope="col">Condition</th>
+                <th scope="col" class="num">Price</th>
+            </tr>
+        </thead>
+        <tbody>
+<tr data-cat="Processors">
+    <th scope="row">Intel Pentium MMX 200 MHz</th>
+    <td>Processors</td>
+    <td>Tested</td>
+    <td class="num">$24</td>
+</tr>
+<tr data-cat="Memory">
+    <th scope="row">8 MB 72-pin SIMM, matched pair</th>
+    <td>Memory</td>
+    <td>Tested</td>
+    <td class="num">$12</td>
+</tr>
+<tr data-cat="Graphics and sound">
+    <th scope="row">Sound Blaster 16 (ISA)</th>
+    <td>Graphics and sound</td><td>Tested</td>
+    <td class="num">$35</td>
+</tr>
+<tr data-cat="Graphics and sound">
+    <th scope="row">3dfx Voodoo2 12 MB</th>
+    <td>Graphics and sound</td>
+    <td>Tested</td>
+    <td class="num">$85</td>
+</tr>
+<tr data-cat="Storage">
+    <th scope="row">3.5-inch 1.44 MB floppy drive</th>
+    <td>Storage</td>
+    <td>As pulled</td>
+    <td class="num">$15</td>
+</tr>
+<tr data-cat="Storage">
+    <th scope="row">Seagate 540 MB IDE hard drive</th>
+    <td>Storage</td>
+    <td>Tested</td>
+    <td class="num">$28</td>
+</tr>
+<tr data-cat="Boards">
+    <th scope="row">Socket 7 motherboard, AT form</th>
+    <td>Boards</td>
+    <td>For parts</td>
+    <td class="num">$48</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p id="empty" hidden>No parts match. Clear the search or
+     <a href="contact.html">ask Tony</a> to look for it.</p>
+    </main>
+<footer>
+    <p>Tony’s Vintage Parts. Every part is tested before it ships and comes with a 30-day swap.</p>
+</footer>
+</body>
+</html>
